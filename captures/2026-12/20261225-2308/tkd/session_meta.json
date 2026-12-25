@@ -1,0 +1,125 @@
+{
+  "schema_version": "1.0",
+  "capture_id": "20261225-2308_tkd_1798211315",
+  "session_dir": "20261225-2308",
+  "year_month": "2026-12",
+  "recorder_id": "tkd",
+  "room_id": 1907445415,
+  "streamer_uid": "3707022289668908",
+  "auth_mode": "cookie",
+  "sdk_version": "1.0.1",
+  "ws_version": "8.2.0",
+  "live_time_sec": 1798211315,
+  "start_ms": 1798211315000,
+  "start_cst": "2026-12-25T23:08:35+08:00",
+  "end_ms": 1798212066413,
+  "end_cst": "2026-12-25T23:21:06+08:00",
+  "duration_seconds": 751.4,
+  "last_event_ms": 1798212066413,
+  "end_time_quality": "exact_preparing",
+  "post_end_ms": 1798212366413,
+  "sealed": true,
+  "sealed_at": "2026-12-25T15:31:06.997Z",
+  "seal_reason": "grace_expired_room_offline",
+  "grace": null,
+  "grace_resumes": 0,
+  "claimed_offline_event_ids": [
+    "1798135895000:5175:63bdbb2e",
+    "1798212065993:5320:2fc0ca18",
+    "1798212067436:5321:cddb53fd",
+    "1798212070944:5322:21cfbff7",
+    "1798212072823:5323:827e5028",
+    "1798212074178:5324:2c7dd9b8",
+    "1798212074818:5325:84bf786f",
+    "1798212075087:5326:8c9f9e06",
+    "1798212077235:5327:95855273",
+    "1798212081404:5328:1d74b273",
+    "1798212082354:5329:28195293",
+    "1798212100137:5330:47268aee",
+    "1798212184248:5331:62007539"
+  ],
+  "claimed_offline_margins": {
+    "1798135895000:5175:63bdbb2e": "offline_paid",
+    "1798212065993:5320:2fc0ca18": null,
+    "1798212067436:5321:cddb53fd": "post_stream",
+    "1798212070944:5322:21cfbff7": "post_stream",
+    "1798212072823:5323:827e5028": "post_stream",
+    "1798212074178:5324:2c7dd9b8": "post_stream",
+    "1798212074818:5325:84bf786f": "post_stream",
+    "1798212075087:5326:8c9f9e06": "post_stream",
+    "1798212077235:5327:95855273": "post_stream",
+    "1798212081404:5328:1d74b273": "post_stream",
+    "1798212082354:5329:28195293": "post_stream",
+    "1798212100137:5330:47268aee": "post_stream",
+    "1798212184248:5331:62007539": "post_stream"
+  },
+  "title": "在游荡 打个电话",
+  "title_history": [
+    "在游荡 打个电话"
+  ],
+  "title_timeline": [
+    {
+      "ts_ms": 1798211315000,
+      "cst": "2026-12-25T23:08:35+08:00",
+      "title": "在游荡 打个电话",
+      "area": "聊天电台",
+      "source": "room_info"
+    }
+  ],
+  "counts": {
+    "raw_events": 1698,
+    "laplace_events": 256,
+    "dm": 139,
+    "sticker": 87,
+    "sc": 0,
+    "guard": 0,
+    "gift": 30,
+    "parse_errors": 0,
+    "pre_stream": 0,
+    "post_stream": 11,
+    "offline_paid": 1
+  },
+  "identity_stats": {
+    "identified": 256,
+    "anon": 0,
+    "anon_ratio": 0,
+    "by_kind": {
+      "gift": {
+        "identified": 30,
+        "anon": 0
+      },
+      "sticker": {
+        "identified": 87,
+        "anon": 0
+      },
+      "dm": {
+        "identified": 139,
+        "anon": 0
+      }
+    }
+  },
+  "connection_intervals": [
+    {
+      "connected_at_ms": 1798211316650,
+      "disconnected_at_ms": 1798212066413,
+      "reason": "grace_expired_room_offline"
+    }
+  ],
+  "gaps": [],
+  "committed_raw_seq": 1698,
+  "committed_raw_bytes": 1935529,
+  "seal_manifest": {
+    "files": {
+      "laplace_events.jsonl.gz": {
+        "bytes": 19545,
+        "sha256": "ff637562f4bbba792015b53791bb05b78a6a8e909cbfd9457d17f2b1f072a5e3",
+        "lines": 256
+      },
+      "online_series.jsonl.gz": {
+        "bytes": 483,
+        "sha256": "4958f694faa9061e8950bb063252e108ca7128e88a7025a6ff6ea15b6f9a4b64",
+        "lines": 14
+      }
+    }
+  }
+}
