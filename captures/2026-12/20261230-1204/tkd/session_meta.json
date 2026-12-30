@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0",
+  "capture_id": "20261230-1204_tkd_1798603450",
+  "session_dir": "20261230-1204",
+  "year_month": "2026-12",
+  "recorder_id": "tkd",
+  "room_id": 1907445415,
+  "streamer_uid": "3707022289668908",
+  "auth_mode": "cookie",
+  "sdk_version": "1.0.1",
+  "ws_version": "8.2.0",
+  "live_time_sec": 1798603450,
+  "start_ms": 1798603450000,
+  "start_cst": "2026-12-30T12:04:10+08:00",
+  "end_ms": 1798610847596,
+  "end_cst": "2026-12-30T14:07:27+08:00",
+  "duration_seconds": 7397.6,
+  "last_event_ms": 1798610847596,
+  "end_time_quality": "exact_preparing",
+  "post_end_ms": 1798611147596,
+  "sealed": true,
+  "sealed_at": "2026-12-30T06:17:29.413Z",
+  "seal_reason": "grace_expired_room_offline",
+  "grace": null,
+  "grace_resumes": 0,
+  "claimed_offline_event_ids": [
+    "1798602858726:6549:690a5f37",
+    "1798602876670:6550:dad0c74c",
+    "1798602897747:6551:59da2c23",
+    "1798603219163:6552:10149f8a",
+    "1798603271140:6553:ac20a5e8",
+    "1798603305089:6554:4b131796",
+    "1798603380062:6555:1e23aa7f",
+    "1798603433300:6556:1d2e3f6e",
+    "1798603444002:6557:4af3f79d",
+    "1798611071184:6558:3fb4a447",
+    "1798611075281:6559:5dc12f93"
+  ],
+  "claimed_offline_margins": {
+    "1798602858726:6549:690a5f37": "pre_stream",
+    "1798602876670:6550:dad0c74c": "pre_stream",
+    "1798602897747:6551:59da2c23": "pre_stream",
+    "1798603219163:6552:10149f8a": "pre_stream",
+    "1798603271140:6553:ac20a5e8": "pre_stream",
+    "1798603305089:6554:4b131796": "pre_stream",
+    "1798603380062:6555:1e23aa7f": "pre_stream",
+    "1798603433300:6556:1d2e3f6e": "pre_stream",
+    "1798603444002:6557:4af3f79d": "pre_stream",
+    "1798611071184:6558:3fb4a447": "post_stream",
+    "1798611075281:6559:5dc12f93": "post_stream"
+  },
+  "title": "水师傅午间煮煮-底噪超级无敌巨大",
+  "title_history": [
+    "水师傅午间煮煮",
+    "水师傅午间煮煮-底噪超级无敌巨大"
+  ],
+  "title_timeline": [
+    {
+      "ts_ms": 1798603450000,
+      "cst": "2026-12-30T12:04:10+08:00",
+      "title": "水师傅午间煮煮",
+      "area": "虚拟日常",
+      "source": "room_info"
+    },
+    {
+      "ts_ms": 1798603474020,
+      "cst": "2026-12-30T12:04:34+08:00",
+      "title": "水师傅午间煮煮-底噪超级无敌巨大",
+      "area": "虚拟日常",
+      "source": "room_change"
+    }
+  ],
+  "counts": {
+    "raw_events": 13968,
+    "laplace_events": 1774,
+    "dm": 1000,
+    "sticker": 648,
+    "sc": 14,
+    "guard": 2,
+    "gift": 110,
+    "parse_errors": 0,
+    "pre_stream": 9,
+    "post_stream": 2,
+    "offline_paid": 0
+  },
+  "identity_stats": {
+    "identified": 1774,
+    "anon": 0,
+    "anon_ratio": 0,
+    "by_kind": {
+      "sticker": {
+        "identified": 648,
+        "anon": 0
+      },
+      "dm": {
+        "identified": 1000,
+        "anon": 0
+      },
+      "gift": {
+        "identified": 110,
+        "anon": 0
+      },
+      "sc": {
+        "identified": 14,
+        "anon": 0
+      },
+      "guard": {
+        "identified": 2,
+        "anon": 0
+      }
+    }
+  },
+  "connection_intervals": [
+    {
+      "connected_at_ms": 1798603450637,
+      "disconnected_at_ms": 1798610847596,
+      "reason": "grace_expired_room_offline"
+    }
+  ],
+  "gaps": [],
+  "committed_raw_seq": 13968,
+  "committed_raw_bytes": 15261526,
+  "seal_manifest": {
+    "files": {
+      "laplace_events.jsonl.gz": {
+        "bytes": 134063,
+        "sha256": "f1ae41ad8f9c074ba65f455cb72e75cccccc58b9c72c18c814aa074d85cab9e0",
+        "lines": 1774
+      },
+      "online_series.jsonl.gz": {
+        "bytes": 3004,
+        "sha256": "41d4ceff5604af85317d8149a984a3fc126997225bddab36fcdde3fa1ea3ede4",
+        "lines": 124
+      }
+    }
+  }
+}
