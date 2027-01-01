@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "capture_id": "20270101-1500_tkd_1798786832",
+  "session_dir": "20270101-1500",
+  "year_month": "2027-01",
+  "recorder_id": "tkd",
+  "room_id": 1907445415,
+  "streamer_uid": "3707022289668908",
+  "auth_mode": "cookie",
+  "sdk_version": "1.0.1",
+  "ws_version": "8.2.0",
+  "live_time_sec": 1798786832,
+  "start_ms": 1798786832000,
+  "start_cst": "2027-01-01T15:00:32+08:00",
+  "end_ms": 1798796252134,
+  "end_cst": "2027-01-01T17:37:32+08:00",
+  "duration_seconds": 9420.1,
+  "last_event_ms": 1798796252134,
+  "end_time_quality": "exact_preparing",
+  "post_end_ms": 1798796552134,
+  "sealed": true,
+  "sealed_at": "2027-01-01T09:47:33.908Z",
+  "seal_reason": "grace_expired_room_offline",
+  "grace": null,
+  "grace_resumes": 0,
+  "claimed_offline_event_ids": [
+    "1798784498000:7100:49f8e490",
+    "1798796253837:7101:6eb3a424"
+  ],
+  "claimed_offline_margins": {
+    "1798784498000:7100:49f8e490": "offline_paid",
+    "1798796253837:7101:6eb3a424": "post_stream"
+  },
+  "title": "喔我醒了",
+  "title_history": [
+    "喔我醒了"
+  ],
+  "title_timeline": [
+    {
+      "ts_ms": 1798786832000,
+      "cst": "2027-01-01T15:00:32+08:00",
+      "title": "喔我醒了",
+      "area": "虚拟日常",
+      "source": "room_info"
+    }
+  ],
+  "counts": {
+    "raw_events": 12173,
+    "laplace_events": 2229,
+    "dm": 1441,
+    "sticker": 704,
+    "sc": 17,
+    "guard": 0,
+    "gift": 67,
+    "parse_errors": 0,
+    "pre_stream": 0,
+    "post_stream": 1,
+    "offline_paid": 1
+  },
+  "identity_stats": {
+    "identified": 2229,
+    "anon": 0,
+    "anon_ratio": 0,
+    "by_kind": {
+      "gift": {
+        "identified": 67,
+        "anon": 0
+      },
+      "dm": {
+        "identified": 1441,
+        "anon": 0
+      },
+      "sticker": {
+        "identified": 704,
+        "anon": 0
+      },
+      "sc": {
+        "identified": 17,
+        "anon": 0
+      }
+    }
+  },
+  "connection_intervals": [
+    {
+      "connected_at_ms": 1798786833821,
+      "disconnected_at_ms": 1798796252134,
+      "reason": "grace_expired_room_offline"
+    }
+  ],
+  "gaps": [],
+  "committed_raw_seq": 12173,
+  "committed_raw_bytes": 15681433,
+  "seal_manifest": {
+    "files": {
+      "laplace_events.jsonl.gz": {
+        "bytes": 155959,
+        "sha256": "ad64cae9138c406d9432d7d8b0136dfa6b668d63d6bf62a39d2cf1d5334ece1e",
+        "lines": 2229
+      },
+      "online_series.jsonl.gz": {
+        "bytes": 3670,
+        "sha256": "341313363a3f4e6b677d1edd2ec4aebfbf3cc4144bcc782a65da0d7b592b731a",
+        "lines": 158
+      }
+    }
+  }
+}
